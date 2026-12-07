@@ -1,7 +1,5 @@
 # Game Brief: Trạm Xăng Km 47
 
-## In your words
-"lam thu 1 prototype game kinh di ca truc dem" (phong cách tham khảo: Chilla's Art)
 1. Nơi trực: trạm xăng ven đường
 2. Mối đe dọa: một vị khách lạ ghé lại nhiều lần, mỗi lần "sai" hơn một chút, cuối đêm thì đuổi theo bạn
 3. Vũ khí: không có, chỉ trốn và chạy
